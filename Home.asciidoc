@@ -1,3 +1,3 @@
 ## Welcome to the Knowledge Management wiki!
 
-<<Linux,Linux.html>> 
+<<Linux.html,Linux>> 
