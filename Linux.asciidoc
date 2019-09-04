@@ -3,6 +3,16 @@ Doc Writer <doc.writer@asciidoctor.org>
 v 1.0, 2019-09-04
 :toc:
 
+== Sed (Stream EDitor)
+
+* *Find and Replace text* 
+
+	sed -i 's/old-text/new-text/g' input.txt
+
+=== References
+https://www.cyberciti.biz/faq/how-to-use-sed-to-find-and-replace-text-in-files-in-linux-unix-shell/[Source nixCraft]
+
+
 == Awk commands
 
 * *Delete leading whitespace* (spaces and tabs) from the beginning of each line.
