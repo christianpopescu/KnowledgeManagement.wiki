@@ -30,3 +30,17 @@ https://www.cyberciti.biz/faq/how-to-use-sed-to-find-and-replace-text-in-files-i
 === References
 
 http://www.dba-oracle.com/t_awk_commands.htm[Dba Oracle awk commands]
+
+== Miscellaneous
+
+=== Fill a file with random data
+
+[source,bash]
+	dd if=/dev/random of=output_file.txt count=12 bs=1024
+		
+=== Process a text file containing file names, execute a command on this filenames
+
+* *Example:* Copy the files indicated in _list.txt_ to folder _tmp_
+
+[source,bash]
+	while IFS= read -r line; do cp "$line" tmp; done < lst.txt
