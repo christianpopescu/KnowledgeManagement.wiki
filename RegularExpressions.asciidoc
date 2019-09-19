@@ -1,0 +1,14 @@
+= Regular Expressions
+Doc Writer <doc.writer@asciidoctor.org>
+v 1.0, 2019-09-20
+:toc:
+
+== Simple useful regular expressions
+
+* *Find date hour like in log files* 
+
+Example: 2019-09-19 13:46:38,092
+
+	(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2}):(\d{2}),(\d{3})
+
+     sed 's/[0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\} [0-9]\{2\}:[0-9]\{2\}:[0-9]\{2\},[0-9]\{3\}//g' inputfile.txt

@@ -9,6 +9,9 @@ v 1.0, 2019-09-04
 
 	sed -i 's/old-text/new-text/g' input.txt
 
+* *Delete log like date + time from log files* 
+	sed 's/[0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\} [0-9]\{2\}:[0-9]\{2\}:[0-9]\{2\},[0-9]\{3\}//g' input.txt
+	
 === References
 https://www.cyberciti.biz/faq/how-to-use-sed-to-find-and-replace-text-in-files-in-linux-unix-shell/[Source nixCraft]
 
