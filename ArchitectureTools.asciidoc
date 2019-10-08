@@ -11,7 +11,32 @@ PlantUMl is an open source tool that allows to create UML diagrams specified by 
 
 http://plantuml.com/en/index[Plant UML Homepage]
 
-== Graphiz - Graph Visualization Software
+=== Installation
+
+* Download jar
+
+* Copy to choosen folder
+
+* Set GRAPHVIZ_DOT environment variable to point to dot.exe in bin folder of Graphiz
+
+	Example: set GRAPHVIZ_DOT=E:\ccp_vhdd_app\graphviz-2.38\release\bin\dot.exe
+
+* Run
+
+	java -jar plantuml.jar sequenceDiagram.txt
+
+== Graphviz - Graph Visualization Software
+
+=== Introduction
 
 http://www.graphviz.org/[Graphiz Homepage]
 
+=== Installation
+
+Personal preference
+
+* Download Zip file
+
+* Unzip file
+
+* Add bin folder to the path
