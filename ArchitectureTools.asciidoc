@@ -13,9 +13,10 @@ http://plantuml.com/en/index[Plant UML Homepage]
 
 === Installation
 
-* Download jar
+* Download jar file.
 
-* Copy to choosen folder
+* Copy to choosen folder.
+
 
 * Set GRAPHVIZ_DOT environment variable to point to dot.exe in bin folder of Graphiz
 
