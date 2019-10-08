@@ -22,6 +22,20 @@ http://plantuml.com/en/index[Plant UML Homepage]
 
 	Example: set GRAPHVIZ_DOT=E:\ccp_vhdd_app\graphviz-2.38\release\bin\dot.exe
 
+* Test installation
+
+	java -jar plantuml.jar -testdot.txt
+	
+where testdot.txt
+
+	@startuml
+	testdot
+	@enduml
+	
+	
+image::Images/ArchitectureTools-TestDot-img1.png[Test result OK]
+
+	
 * Run
 
 	java -jar plantuml.jar sequenceDiagram.txt
