@@ -1,0 +1,12 @@
+= Source Control Management
+Doc Writer <doc.writer@asciidoctor.org>
+v 1.0, 2019-10-10
+:toc:
+
+== Git
+
+
+==== Rename remote branch
+
+https://stackoverflow.com/questions/4753888/renaming-branches-remotely-in-git[Rename remote branch from stackoverflow]
+
