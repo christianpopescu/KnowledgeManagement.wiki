@@ -1,0 +1,8 @@
+= Post Script
+Doc Writer <christian.popescu@outlook.com>
+v 1.0, 2019-11-16
+:toc:
+
+== PostScript
+
+== GhostScript
