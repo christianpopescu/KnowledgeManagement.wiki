@@ -9,13 +9,16 @@ It is a dynamically typed, concatenative programming language.
 
 == GhostScript
 
-*Ghostscript* is a suite of software based on an interpreter for *Adobe Systems' PostScript* and *Portable Document Format (PDF)* page description languages.
- Its main purposes are the rasterization or rendering of such page description language files, for the display or printing of document pages, and the conversion between PostScript and PDF files.
+*Ghostscript* is a suite of software based on an interpreter for *Adobe Systems' PostScript*
+ and *Portable Document Format (PDF)* page description languages.
+ Its main purposes are the rasterization or rendering of such page description language files,
+  for the display or printing of document pages, and the conversion between PostScript and PDF files.
  
- https://www.ghostscript.com/[Home Site]
+https://www.ghostscript.com/[Home Site]
  
- == Installation
- === Windows
+== Installation
+
+=== Windows
  
  To install Ghostscript on Windows, you should run the installer executable. 
  	_Example_: gs950w64.exe - installer for 9.5 version x64.
@@ -36,7 +39,8 @@ It is a dynamically typed, concatenative programming language.
  	ps2pdf fasc5a.ps "Pre-Fascicle 5a (Mathematical Preliminaries Redux).pdf"
  
  
- == References
  
- https://en.wikipedia.org/wiki/Ghostscript[Wikipedia Ghostscript] 
- https://en.wikipedia.org/wiki/PostScript[Wikipedia PostScript] 
+== References
+ 
+https://en.wikipedia.org/wiki/Ghostscript[Wikipedia Ghostscript] 
+https://en.wikipedia.org/wiki/PostScript[Wikipedia PostScript] 
