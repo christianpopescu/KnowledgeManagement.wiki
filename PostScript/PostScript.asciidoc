@@ -4,5 +4,39 @@ v 1.0, 2019-11-16
 :toc:
 
 == PostScript
+*PostScript (PS)* is a page description language in the electronic publishing and desktop publishing business.
+It is a dynamically typed, concatenative programming language.
 
 == GhostScript
+
+*Ghostscript* is a suite of software based on an interpreter for *Adobe Systems' PostScript* and *Portable Document Format (PDF)* page description languages.
+ Its main purposes are the rasterization or rendering of such page description language files, for the display or printing of document pages, and the conversion between PostScript and PDF files.
+ 
+ https://www.ghostscript.com/[Home Site]
+ 
+ == Installation
+ === Windows
+ 
+ To install Ghostscript on Windows, you should run the installer executable. 
+ 	_Example_: gs950w64.exe - installer for 9.5 version x64.
+ 
+ The installer includes files in these subdirectories:
+
+	gs#.##\bin
+	gs#.##\examples
+	gs#.##\lib
+	gs#.##\doc
+	gs#.##\Resource fonts
+ 
+ The executable is in *bin* folder
+ The batchs are in *lib* folder
+ 
+ Example, convert ps to pdf:
+ 
+ 	ps2pdf fasc5a.ps "Pre-Fascicle 5a (Mathematical Preliminaries Redux).pdf"
+ 
+ 
+ == References
+ 
+ https://en.wikipedia.org/wiki/Ghostscript[Wikipedia Ghostscript] 
+ https://en.wikipedia.org/wiki/PostScript[Wikipedia PostScript] 
