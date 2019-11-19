@@ -3,7 +3,7 @@
 * [Home](./Home)
 * Architecture
      * [Architecture tools](./ArchitectureTools)
-* [Ressources](./Ressources/ProgrammingLanguages)
+* [Ressources](./Ressources/PL
 * [Linux](./Linux)
 * [Regular Expressions](./RegularExpressions)
 * [Source Code Management](./SourceControlManagement)
