@@ -11,6 +11,8 @@ PlantUMl is an open source tool that allows to create UML diagrams specified by 
 
 http://plantuml.com/en/index[Plant UML Homepage]
 
+https://crashedmind.github.io/PlantUMLHitchhikersGuide/[PlantUMLHitchhikersGuide]
+
 === Installation
 
 * Download jar file.
